@@ -1,0 +1,366 @@
+{
+ "en": {
+  "m0": [
+   "It is Easter morning. The Easter Bunny is hopping along, with a cart full of colourful eggs.",
+   "nar"
+  ],
+  "m1": [
+   "But look! Here come Chef Cluck and his cheeky hens.",
+   "nar"
+  ],
+  "m2": [
+   "They want to make scrambled eggs for breakfast!",
+   "nar"
+  ],
+  "m3": [
+   "Hey! Stop that! Those are Easter eggs!",
+   "bun"
+  ],
+  "m4": [
+   "Crash! Oh no. The eggs fly high into the air, all over the land.",
+   "nar"
+  ],
+  "m5": [
+   "Quick, Easter Bunny! Grab your basket and catch them all.",
+   "nar"
+  ],
+  "m6": [
+   "Hop, hop! Let's go!",
+   "bun"
+  ],
+  "m7": [
+   "The very last egg is back in the basket. Well done!",
+   "nar"
+  ],
+  "m8": [
+   "And Chef Cluck? He was only hungry.",
+   "nar"
+  ],
+  "m9": [
+   "Here you go, Chef. A treat for you, too.",
+   "bun"
+  ],
+  "m10": [
+   "A giant chocolate egg! Now the hens help to hide the Easter eggs.",
+   "nar"
+  ],
+  "m11": [
+   "And so every child finds an Easter egg, just in time.",
+   "nar"
+  ],
+  "m12": [
+   "Hop, hop, hooray! Happy Easter!",
+   "bun"
+  ],
+  "o0": [
+   "Slide your finger to move the bunny. Catch the eggs in your basket!",
+   "nar"
+  ],
+  "o1": [
+   "Careful! That hen is cooking. Do not catch the scrambled egg!",
+   "nar"
+  ],
+  "o2": [
+   "Catch the bubble with the big basket. Then catching is easy!",
+   "nar"
+  ],
+  "o3": [
+   "Into the blossom wood! The magnet pulls the eggs right to you.",
+   "nar"
+  ],
+  "o4": [
+   "Golden eggs count five times. And the umbrella keeps you clean!",
+   "nar"
+  ],
+  "o5": [
+   "White hens! They drop three at once. Watch out!",
+   "nar"
+  ],
+  "o6": [
+   "Welcome to the farm. The clock makes everything slow.",
+   "nar"
+  ],
+  "o7": [
+   "The little chick wants to help. Catch it and it steers for you!",
+   "nar"
+  ],
+  "o8": [
+   "The roosters aim really well. Keep moving, bunny!",
+   "nar"
+  ],
+  "o9": [
+   "Up on the windy hills. The wind blows the eggs sideways!",
+   "nar"
+  ],
+  "o10": [
+   "The carrot makes the bunny super fast.",
+   "nar"
+  ],
+  "o11": [
+   "So many hens! Remember your umbrella.",
+   "nar"
+  ],
+  "o12": [
+   "The moon is out. We are nearly there.",
+   "nar"
+  ],
+  "o13": [
+   "Catch lots in a row, and the hop fever begins!",
+   "nar"
+  ],
+  "o14": [
+   "There is Chef Cluck! Catch the last eggs and stay clean!",
+   "nar"
+  ],
+  "w0": [
+   "Wonderful! All caught!",
+   "nar"
+  ],
+  "w1": [
+   "Super, bunny!",
+   "nar"
+  ],
+  "w2": [
+   "What a catch!",
+   "nar"
+  ],
+  "w3": [
+   "Hooray! On we go!",
+   "nar"
+  ],
+  "l0": [
+   "Oops, that was a lot of scrambled egg. Try again!",
+   "nar"
+  ],
+  "p_big": [
+   "Big basket!",
+   "bun"
+  ],
+  "p_mag": [
+   "Magnet!",
+   "bun"
+  ],
+  "p_umb": [
+   "Umbrella!",
+   "bun"
+  ],
+  "p_slow": [
+   "Slow motion!",
+   "bun"
+  ],
+  "p_auto": [
+   "Go, little chick!",
+   "bun"
+  ],
+  "p_x2": [
+   "Double points!",
+   "bun"
+  ],
+  "p_fast": [
+   "Carrot turbo!",
+   "bun"
+  ],
+  "p_fever": [
+   "Hop fever!",
+   "bun"
+  ],
+  "x0": [
+   "Eww!",
+   "bun"
+  ],
+  "x1": [
+   "Yuck! Scrambled egg!",
+   "bun"
+  ],
+  "x2": [
+   "Oh no!",
+   "bun"
+  ],
+  "t0": [
+   "Hop, hop! Bunny Catch!",
+   "bun"
+  ]
+ },
+ "de": {
+  "m0": [
+   "Es ist Ostermorgen. Der Osterhase hoppelt los, mit einem Wagen voller bunter Eier.",
+   "nar"
+  ],
+  "m1": [
+   "Aber schau! Da kommen Koch Gockel und seine frechen Hühner.",
+   "nar"
+  ],
+  "m2": [
+   "Sie wollen Rührei zum Frühstück machen!",
+   "nar"
+  ],
+  "m3": [
+   "Hey! Lasst das! Das sind doch Ostereier!",
+   "bun"
+  ],
+  "m4": [
+   "Rumms! Oh nein. Die Eier fliegen hoch in die Luft, überall ins Land.",
+   "nar"
+  ],
+  "m5": [
+   "Schnell, Osterhase! Nimm deinen Korb und fang sie alle auf.",
+   "nar"
+  ],
+  "m6": [
+   "Hopp, hopp! Los geht's!",
+   "bun"
+  ],
+  "m7": [
+   "Das allerletzte Ei ist wieder im Korb. Gut gemacht!",
+   "nar"
+  ],
+  "m8": [
+   "Und Koch Gockel? Der hatte nur Hunger.",
+   "nar"
+  ],
+  "m9": [
+   "Hier, Koch Gockel. Eine Leckerei auch für dich.",
+   "bun"
+  ],
+  "m10": [
+   "Ein riesiges Schokoladenei! Jetzt helfen die Hühner, die Ostereier zu verstecken.",
+   "nar"
+  ],
+  "m11": [
+   "Und so findet jedes Kind ein Osterei, gerade noch rechtzeitig.",
+   "nar"
+  ],
+  "m12": [
+   "Hopp, hopp, hurra! Frohe Ostern!",
+   "bun"
+  ],
+  "o0": [
+   "Wische mit dem Finger, um den Osterhasen zu bewegen. Fang die Eier mit dem Korb!",
+   "nar"
+  ],
+  "o1": [
+   "Vorsicht! Das Huhn kocht gerade. Fang bloß nicht das Rührei!",
+   "nar"
+  ],
+  "o2": [
+   "Fang die Blase mit dem Riesenkorb. Dann ist das Fangen ganz leicht!",
+   "nar"
+  ],
+  "o3": [
+   "Ab in den Blütenwald! Der Magnet zieht die Eier direkt zu dir.",
+   "nar"
+  ],
+  "o4": [
+   "Goldene Eier zählen fünffach. Und der Regenschirm hält dich sauber!",
+   "nar"
+  ],
+  "o5": [
+   "Weiße Hühner! Die lassen gleich drei auf einmal fallen. Pass auf!",
+   "nar"
+  ],
+  "o6": [
+   "Willkommen auf dem Bauernhof. Die Uhr macht alles ganz langsam.",
+   "nar"
+  ],
+  "o7": [
+   "Das kleine Küken will helfen. Fang es, dann lenkt es für dich!",
+   "nar"
+  ],
+  "o8": [
+   "Die Hähne zielen richtig gut. Bleib in Bewegung, Osterhase!",
+   "nar"
+  ],
+  "o9": [
+   "Hinauf auf die Windhügel. Der Wind pustet die Eier zur Seite!",
+   "nar"
+  ],
+  "o10": [
+   "Die Möhre macht den Osterhasen superschnell.",
+   "nar"
+  ],
+  "o11": [
+   "So viele Hühner! Denk an deinen Regenschirm.",
+   "nar"
+  ],
+  "o12": [
+   "Der Mond scheint. Wir sind fast da.",
+   "nar"
+  ],
+  "o13": [
+   "Fang ganz viele hintereinander, dann beginnt das Hüpf-Fieber!",
+   "nar"
+  ],
+  "o14": [
+   "Da ist Koch Gockel! Fang die letzten Eier und bleib sauber!",
+   "nar"
+  ],
+  "w0": [
+   "Wunderbar! Alles gefangen!",
+   "nar"
+  ],
+  "w1": [
+   "Super, Osterhase!",
+   "nar"
+  ],
+  "w2": [
+   "Toll gefangen!",
+   "nar"
+  ],
+  "w3": [
+   "Hurra! Weiter geht's!",
+   "nar"
+  ],
+  "l0": [
+   "Huch, das war aber viel Rührei. Versuch es nochmal!",
+   "nar"
+  ],
+  "p_big": [
+   "Riesenkorb!",
+   "bun"
+  ],
+  "p_mag": [
+   "Magnet!",
+   "bun"
+  ],
+  "p_umb": [
+   "Regenschirm!",
+   "bun"
+  ],
+  "p_slow": [
+   "Zeitlupe!",
+   "bun"
+  ],
+  "p_auto": [
+   "Los, kleines Küken!",
+   "bun"
+  ],
+  "p_x2": [
+   "Doppelte Punkte!",
+   "bun"
+  ],
+  "p_fast": [
+   "Möhren-Turbo!",
+   "bun"
+  ],
+  "p_fever": [
+   "Hüpf-Fieber!",
+   "bun"
+  ],
+  "x0": [
+   "Iiih!",
+   "bun"
+  ],
+  "x1": [
+   "Igitt! Rührei!",
+   "bun"
+  ],
+  "x2": [
+   "Oh nein!",
+   "bun"
+  ],
+  "t0": [
+   "Hopp, hopp! Bunny Catch!",
+   "bun"
+  ]
+ }
+}
