@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.1.0',BUILT='2026-12-07 21:55 UTC';
+const VERSION='0.1.1',BUILT='2026-12-25 10:31 UTC';
 const $=id=>document.getElementById(id);
 const clamp=(v,a,b)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x);};
 const rnd=(a=1,b)=>b===undefined?Math.random()*a:a+Math.random()*(b-a),pick=a=>a[Math.random()*a.length|0];
@@ -15,7 +15,7 @@ const LANG=(()=>{const q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];
 
 /* ---------- texts ---------- */
 const TXT={
-en:{play:'Play',story:'Story',settings:'Settings',sub:'The Great Egg Rescue',pick:'Choose a level',back:'Back',next:'Next level',again:'Play again',map:'Levels',
+en:{hold:'Parents: press and hold for 3 seconds',play:'Play',story:'Story',settings:'Settings',sub:'The Great Egg Rescue',pick:'Choose a level',back:'Back',next:'Next level',again:'Play again',map:'Levels',
   paused:'Pause',resume:'Keep playing',restart:'Start over',sound:'Sound',music:'Music',voice:'Voice',lang:'Language',on:'On',off:'Off',skip:'Skip ▶',
   level:'Level',go:'Go!',hint:'Slide to move the bunny',
   win:['Wonderful!','Super, bunny!','What a catch!','Hooray!'],lose:'Oops! Too much scrambled egg',loseSub:'Try again, you can do it!',
@@ -23,7 +23,7 @@ en:{play:'Play',story:'Story',settings:'Settings',sub:'The Great Egg Rescue',pic
   worlds:['Flower Meadow','Blossom Wood','Sunny Farm','Windy Hills','Moonlit Garden'],
   pw:{big:'Big basket!',mag:'Magnet!',umb:'Umbrella!',slow:'Slow motion!',auto:'Go, little chick!',x2:'Double points!',fast:'Carrot turbo!'},
   fever:'Hop Fever!',ew:['Eww!','Yuck!','Oh no!'],boing:'Boing!',end:'The End',endSub:'Happy Easter!',finale:'Watch the ending',presentsBy:'presents'},
-de:{play:'Spielen',story:'Geschichte',settings:'Einstellungen',sub:'Die große Eier-Rettung',pick:'Wähle ein Level',back:'Zurück',next:'Nächstes Level',again:'Nochmal',map:'Level',
+de:{hold:'Eltern: 3 Sekunden gedrückt halten',play:'Spielen',story:'Geschichte',settings:'Einstellungen',sub:'Die große Eier-Rettung',pick:'Wähle ein Level',back:'Zurück',next:'Nächstes Level',again:'Nochmal',map:'Level',
   paused:'Pause',resume:'Weiterspielen',restart:'Neu starten',sound:'Töne',music:'Musik',voice:'Stimme',lang:'Sprache',on:'An',off:'Aus',skip:'Weiter ▶',
   level:'Level',go:'Los!',hint:'Wische, um den Osterhasen zu bewegen',
   win:['Wunderbar!','Super, Osterhase!','Toll gefangen!','Hurra!'],lose:'Huch! Zu viel Rührei',loseSub:'Versuch es nochmal, du schaffst das!',
